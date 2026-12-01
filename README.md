@@ -1,3 +1,5 @@
+**Archived.** This repo is no longer maintained and uses outdated versions of .NET and Dapr. See [dapr-actors](https://github.com/diagrid-labs/dapr-actors) and [dapr-dotnet-actors](https://github.com/diagrid-labs/dapr-dotnet-actors) instead.
+
 # Dapr Actor Demos
 
 ## EvilCorp Actor Demo
